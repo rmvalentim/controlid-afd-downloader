@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+*.manifest
+*.exe
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
